@@ -1,0 +1,39 @@
+QID,Question,Expected Answer,Generated Answer,Hit Rate,Precision@3,Recall@3,Answer Correctness
+1,What is Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology?,Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology is 8.77 / 10.0.,Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology is 8.77 / 10.0.,1,0.3333,1.0,1.0
+2,Which company's Engineering & R&D Services is Safwaan eager to contribute to?,Safwaan is eager to contribute to HCL Tech's Engineering & R&D Services.,HCL Tech's Engineering & R&D Services.,1,0.3333,1.0,0.6302
+3,What are the tools used and outcome of the IntelliTrip project?,"Tools used for IntelliTrip include React.js, Node.js, Express.js, MongoDB, Google Maps API, and Netlify. Outcome: Developed an AI-powered travel planner featuring optimized itinerary data structures, modular backend architecture, and a responsive user interface with real-time API integrations.","The tools used for the IntelliTrip project are: 
+1. React.js
+2. Node.js
+3. Express.js
+4. MongoDB
+5. Google Maps API
+6. Netlify
+
+The outcome of the IntelliTrip project is: 
+Developed an AI-powered travel planner featuring optimized itinerary data structures, modular backend architecture, and a responsive user interface with real-time API integrations.",1,1.0,1.0,0.9539
+4,What is the PropAI project and what tools were used to build it?,"PropAI is an AI-Powered Real Estate Intelligence Platform. Tools used include React.js, Node.js, Python, MongoDB, LangGraph, LLaMA 3.3-70B, RAG, and Git.","The PropAI project is an AI-Powered Real Estate Intelligence Platform. It was built using the following tools: 
+
+1. React.js
+2. Node.js
+3. Python
+4. MongoDB
+5. LangGraph
+6. LLaMA 3.3-70B
+7. RAG
+8. Git
+
+The project was developed by a team of 2 members, with the role of Team Leader & AI/Full-Stack Developer. The outcome of the project was an AI-driven real estate platform featuring intelligent property search, investment analysis, mortgage prediction, and personalized recommendations.",1,0.6667,1.0,0.9162
+5,What was Safwaan's role and team size for the AI-Powered E-commerce Platform project?,"For the AI-Powered E-commerce Platform project, the team size was 4 members and Safwaan's role was Team Leader & Full-Stack Developer.","For the AI-Powered E-commerce Platform project, Safwaan's role was Team Leader & Full-Stack Developer, and the team size was 4 members.",1,1.0,1.0,0.992
+6,Where did Safwaan pursue his Diploma Engineering and what was his CGPA?,Safwaan completed his Diploma Engineering at Sree Siddrameshwara Polytechnic with a CGPA of 9.38.,"Mohammed Safwaan pursued his Diploma Engineering at Sree Siddrameshwara Polytechnic, and his CGPA was 9.38.",1,0.3333,1.0,0.9375
+7,What certifications has Safwaan earned from Cisco Networking Academy?,"Safwaan earned Python Essentials, CCNA: Introduction to Networks, and Networking Basics from Cisco Networking Academy.","Safwaan has earned the following certifications from Cisco Networking Academy: 
+
+1. Python Essentials
+2. CCNA: Introduction to Networks
+3. Networking Basics",1,0.3333,1.0,0.8716
+8,Where did Safwaan work as a Data Science and Machine Learning Intern?,"Safwaan worked as a Data Science and Machine Learning Intern at upSkill Campus, collaborating with UniConverge Technologies.","Safwaan worked as a Data Science and Machine Learning Intern at upSkill Campus, where he collaborated with UniConverge Technologies. He also worked as a Machine Learning Intern at IncodeVision.",1,0.3333,1.0,0.9695
+9,What programming languages are listed in Safwaan's technical skills?,"The programming languages listed are Python, Java, and C.","The programming languages listed in Safwaan's technical skills are:
+
+1. Python
+2. Java
+3. C",1,1.0,1.0,0.7206
+10,What certification did Safwaan earn from Oracle University in 2025?,Safwaan earned the Oracle Cloud Infrastructure 2025 Certified Generative AI Professional certification from Oracle University.,Oracle Cloud Infrastructure 2025 Certified Generative Al Professional.,1,0.3333,0.5,0.6442

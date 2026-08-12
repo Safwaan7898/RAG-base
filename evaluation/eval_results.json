@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "total_questions": 10,
+    "retrieval_accuracy_pct": 100.0,
+    "precision_pct": 56.67,
+    "recall_pct": 95.0,
+    "answer_correctness_pct": 86.36
+  },
+  "details": [
+    {
+      "QID": 1,
+      "Question": "What is Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology?",
+      "Expected Answer": "Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology is 8.77 / 10.0.",
+      "Generated Answer": "Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology is 8.77 / 10.0.",
+      "Hit Rate": 1,
+      "Precision@3": 0.3333,
+      "Recall@3": 1.0,
+      "Answer Correctness": 1.0
+    },
+    {
+      "QID": 2,
+      "Question": "Which company's Engineering & R&D Services is Safwaan eager to contribute to?",
+      "Expected Answer": "Safwaan is eager to contribute to HCL Tech's Engineering & R&D Services.",
+      "Generated Answer": "HCL Tech's Engineering & R&D Services.",
+      "Hit Rate": 1,
+      "Precision@3": 0.3333,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.6302
+    },
+    {
+      "QID": 3,
+      "Question": "What are the tools used and outcome of the IntelliTrip project?",
+      "Expected Answer": "Tools used for IntelliTrip include React.js, Node.js, Express.js, MongoDB, Google Maps API, and Netlify. Outcome: Developed an AI-powered travel planner featuring optimized itinerary data structures, modular backend architecture, and a responsive user interface with real-time API integrations.",
+      "Generated Answer": "The tools used for the IntelliTrip project are: \n1. React.js\n2. Node.js\n3. Express.js\n4. MongoDB\n5. Google Maps API\n6. Netlify\n\nThe outcome of the IntelliTrip project is: \nDeveloped an AI-powered travel planner featuring optimized itinerary data structures, modular backend architecture, and a responsive user interface with real-time API integrations.",
+      "Hit Rate": 1,
+      "Precision@3": 1.0,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.9539
+    },
+    {
+      "QID": 4,
+      "Question": "What is the PropAI project and what tools were used to build it?",
+      "Expected Answer": "PropAI is an AI-Powered Real Estate Intelligence Platform. Tools used include React.js, Node.js, Python, MongoDB, LangGraph, LLaMA 3.3-70B, RAG, and Git.",
+      "Generated Answer": "The PropAI project is an AI-Powered Real Estate Intelligence Platform. It was built using the following tools: \n\n1. React.js\n2. Node.js\n3. Python\n4. MongoDB\n5. LangGraph\n6. LLaMA 3.3-70B\n7. RAG\n8. Git\n\nThe project was developed by a team of 2 members, with the role of Team Leader & AI/Full-Stack Developer. The outcome of the project was an AI-driven real estate platform featuring intelligent property search, investment analysis, mortgage prediction, and personalized recommendations.",
+      "Hit Rate": 1,
+      "Precision@3": 0.6667,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.9162
+    },
+    {
+      "QID": 5,
+      "Question": "What was Safwaan's role and team size for the AI-Powered E-commerce Platform project?",
+      "Expected Answer": "For the AI-Powered E-commerce Platform project, the team size was 4 members and Safwaan's role was Team Leader & Full-Stack Developer.",
+      "Generated Answer": "For the AI-Powered E-commerce Platform project, Safwaan's role was Team Leader & Full-Stack Developer, and the team size was 4 members.",
+      "Hit Rate": 1,
+      "Precision@3": 1.0,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.992
+    },
+    {
+      "QID": 6,
+      "Question": "Where did Safwaan pursue his Diploma Engineering and what was his CGPA?",
+      "Expected Answer": "Safwaan completed his Diploma Engineering at Sree Siddrameshwara Polytechnic with a CGPA of 9.38.",
+      "Generated Answer": "Mohammed Safwaan pursued his Diploma Engineering at Sree Siddrameshwara Polytechnic, and his CGPA was 9.38.",
+      "Hit Rate": 1,
+      "Precision@3": 0.3333,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.9375
+    },
+    {
+      "QID": 7,
+      "Question": "What certifications has Safwaan earned from Cisco Networking Academy?",
+      "Expected Answer": "Safwaan earned Python Essentials, CCNA: Introduction to Networks, and Networking Basics from Cisco Networking Academy.",
+      "Generated Answer": "Safwaan has earned the following certifications from Cisco Networking Academy: \n\n1. Python Essentials\n2. CCNA: Introduction to Networks\n3. Networking Basics",
+      "Hit Rate": 1,
+      "Precision@3": 0.3333,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.8716
+    },
+    {
+      "QID": 8,
+      "Question": "Where did Safwaan work as a Data Science and Machine Learning Intern?",
+      "Expected Answer": "Safwaan worked as a Data Science and Machine Learning Intern at upSkill Campus, collaborating with UniConverge Technologies.",
+      "Generated Answer": "Safwaan worked as a Data Science and Machine Learning Intern at upSkill Campus, where he collaborated with UniConverge Technologies. He also worked as a Machine Learning Intern at IncodeVision.",
+      "Hit Rate": 1,
+      "Precision@3": 0.3333,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.9695
+    },
+    {
+      "QID": 9,
+      "Question": "What programming languages are listed in Safwaan's technical skills?",
+      "Expected Answer": "The programming languages listed are Python, Java, and C.",
+      "Generated Answer": "The programming languages listed in Safwaan's technical skills are:\n\n1. Python\n2. Java\n3. C",
+      "Hit Rate": 1,
+      "Precision@3": 1.0,
+      "Recall@3": 1.0,
+      "Answer Correctness": 0.7206
+    },
+    {
+      "QID": 10,
+      "Question": "What certification did Safwaan earn from Oracle University in 2025?",
+      "Expected Answer": "Safwaan earned the Oracle Cloud Infrastructure 2025 Certified Generative AI Professional certification from Oracle University.",
+      "Generated Answer": "Oracle Cloud Infrastructure 2025 Certified Generative Al Professional.",
+      "Hit Rate": 1,
+      "Precision@3": 0.3333,
+      "Recall@3": 0.5,
+      "Answer Correctness": 0.6442
+    }
+  ]
+}

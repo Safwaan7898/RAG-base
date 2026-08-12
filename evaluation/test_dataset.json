@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "What is Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology?",
+    "expected_answer": "Mohammed Safwaan's current CGPA at Kalpataru Institute of Technology is 8.77 / 10.0.",
+    "keywords": ["8.77", "Kalpataru Institute of Technology"]
+  },
+  {
+    "id": 2,
+    "question": "Which company's Engineering & R&D Services is Safwaan eager to contribute to?",
+    "expected_answer": "Safwaan is eager to contribute to HCL Tech's Engineering & R&D Services.",
+    "keywords": ["HCL Tech", "Engineering & R&D Services"]
+  },
+  {
+    "id": 3,
+    "question": "What are the tools used and outcome of the IntelliTrip project?",
+    "expected_answer": "Tools used for IntelliTrip include React.js, Node.js, Express.js, MongoDB, Google Maps API, and Netlify. Outcome: Developed an AI-powered travel planner featuring optimized itinerary data structures, modular backend architecture, and a responsive user interface with real-time API integrations.",
+    "keywords": ["IntelliTrip", "React.js", "Node.js", "Google Maps API"]
+  },
+  {
+    "id": 4,
+    "question": "What is the PropAI project and what tools were used to build it?",
+    "expected_answer": "PropAI is an AI-Powered Real Estate Intelligence Platform. Tools used include React.js, Node.js, Python, MongoDB, LangGraph, LLaMA 3.3-70B, RAG, and Git.",
+    "keywords": ["PropAI", "Real Estate", "LangGraph", "LLaMA 3.3-70B"]
+  },
+  {
+    "id": 5,
+    "question": "What was Safwaan's role and team size for the AI-Powered E-commerce Platform project?",
+    "expected_answer": "For the AI-Powered E-commerce Platform project, the team size was 4 members and Safwaan's role was Team Leader & Full-Stack Developer.",
+    "keywords": ["E-commerce", "4 Members", "Team Leader"]
+  },
+  {
+    "id": 6,
+    "question": "Where did Safwaan pursue his Diploma Engineering and what was his CGPA?",
+    "expected_answer": "Safwaan completed his Diploma Engineering at Sree Siddrameshwara Polytechnic with a CGPA of 9.38.",
+    "keywords": ["Sree Siddrameshwara Polytechnic", "9.38"]
+  },
+  {
+    "id": 7,
+    "question": "What certifications has Safwaan earned from Cisco Networking Academy?",
+    "expected_answer": "Safwaan earned Python Essentials, CCNA: Introduction to Networks, and Networking Basics from Cisco Networking Academy.",
+    "keywords": ["Python Essentials", "CCNA", "Networking Basics"]
+  },
+  {
+    "id": 8,
+    "question": "Where did Safwaan work as a Data Science and Machine Learning Intern?",
+    "expected_answer": "Safwaan worked as a Data Science and Machine Learning Intern at upSkill Campus, collaborating with UniConverge Technologies.",
+    "keywords": ["upSkill Campus", "UniConverge Technologies"]
+  },
+  {
+    "id": 9,
+    "question": "What programming languages are listed in Safwaan's technical skills?",
+    "expected_answer": "The programming languages listed are Python, Java, and C.",
+    "keywords": ["Python", "Java", "C"]
+  },
+  {
+    "id": 10,
+    "question": "What certification did Safwaan earn from Oracle University in 2025?",
+    "expected_answer": "Safwaan earned the Oracle Cloud Infrastructure 2025 Certified Generative AI Professional certification from Oracle University.",
+    "keywords": ["Oracle Cloud Infrastructure", "Generative AI Professional"]
+  }
+]

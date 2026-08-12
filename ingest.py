@@ -5,7 +5,7 @@ from loaders.pdf_loader import PDFLoader
 from services.embeddings import EmbeddingModel
 from config import DB_DIRECTORY
 
-PDF_PATH = "DATA\KIT_Mohammed Safwaan_CSE_Net.pdf"
+PDF_PATH = "DATA/KIT_Mohammed Safwaan_CSE_Net.pdf"
 
 documents = PDFLoader.load_pdf(PDF_PATH)
 

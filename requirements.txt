@@ -10,3 +10,6 @@ sentence-transformers==5.1.0
 chromadb
 pypdf
 python-dotenv
+rank-bm25
+pandas
+scikit-learn

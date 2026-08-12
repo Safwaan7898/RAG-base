@@ -1,8 +1,10 @@
-from loaders.pdf_loader import PDFLoader
 from services.vector_db import VectorDB
+from langchain.schema import Document
 
-docs = PDFLoader.load_pdf(r"C:\Users\mmoha\RAG Projects\RAG_BASE-main\RAG_BASE-main\DATA\KIT_Mohammed Safwaan_CSE_Net.pdf")
+# Use a small in-memory document for tests instead of an external PDF file
+docs = [Document(page_content="Test document content", metadata={"source": "test"})]
 
-db = VectorDB.create(docs)
+# Ensure the vector DB can be loaded (creation/persistence is handled elsewhere)
+db = VectorDB.load()
 
-print("Database Created Successfully")
+print("Database Loaded Successfully")
